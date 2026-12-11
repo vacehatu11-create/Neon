@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neon Dodge</string>
+    <string name="nav_play">Arena</string>
+    <string name="nav_shop">Skins</string>
+    <string name="nav_missions">Missions</string>
+    <string name="nav_ranks">Ranks</string>
+
+    <string name="action_play">LAUNCH RUN</string>
+    <string name="action_daily_challenge">DAILY CHALLENGE</string>
+    <string name="action_replay">PLAY AGAIN</string>
+    <string name="action_home">LOBBY</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_share_card">SHARE SCORECARD</string>
+    <string name="action_challenge_friend">CHALLENGE CODE</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_claim">CLAIM</string>
+    <string name="action_claimed">CLAIMED</string>
+    <string name="action_buy">UNLOCK</string>
+    <string name="action_equip">EQUIP</string>
+    <string name="action_equipped">EQUIPPED</string>
+
+    <string name="label_best_score">BEST</string>
+    <string name="label_prev_score">LAST RUN</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_coins">COINS</string>
+    <string name="label_speed">SPEED</string>
+    <string name="label_new_record">NEW RECORD!</string>
+    <string name="label_game_over">SYSTEM BREACH</string>
+    <string name="label_paused">RUN PAUSED</string>
+    <string name="label_drag_hint">Drag anywhere to steer the orb</string>
+    <string name="label_daily_seed_tag">SEEDED EVENT • 2X COINS</string>
+    <string name="label_missions_title">Daily Missions</string>
+    <string name="label_achievements_title">Achievements</string>
+    <string name="label_leaderboard_title">Cyber Leaderboard</string>
+    <string name="label_challenge_box">Friend Challenge</string>
+    <string name="label_privacy_policy">Privacy &amp; Data Policy</string>
+    <string name="privacy_policy_body">Neon Dodge stores your scores, coins, unlocked skins, missions, and preferences locally on your device using Android Jetpack DataStore. No personal data is collected, sold, or transmitted to external servers. Challenge codes encode only your run seed and score locally for sharing via your device share sheet.</string>
+</resources>

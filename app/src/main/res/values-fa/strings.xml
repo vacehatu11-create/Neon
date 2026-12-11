@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Neon Dodge</string>
+    <string name="nav_play">میدان</string>
+    <string name="nav_shop">فروشگاه</string>
+    <string name="nav_missions">مأموریت</string>
+    <string name="nav_ranks">رتبه‌بندی</string>
+
+    <string name="action_play">شروع بازی</string>
+    <string name="action_daily_challenge">چالش روزانه</string>
+    <string name="action_replay">بازی مجدد</string>
+    <string name="action_home">بازگشت به خانه</string>
+    <string name="action_pause">توقف</string>
+    <string name="action_resume">ادامه</string>
+    <string name="action_share_card">اشتراک کارت نتیجه</string>
+    <string name="action_challenge_friend">کد چالش دوستان</string>
+    <string name="action_settings">تنظیمات</string>
+    <string name="action_close">بستن</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_claim">دریافت پاداش</string>
+    <string name="action_claimed">دریافت شد</string>
+    <string name="action_buy">خرید</string>
+    <string name="action_equip">انتخاب</string>
+    <string name="action_equipped">فعال</string>
+
+    <string name="label_best_score">بهترین رکورد</string>
+    <string name="label_prev_score">رکورد قبلی</string>
+    <string name="label_score">امتیاز</string>
+    <string name="label_coins">سکه</string>
+    <string name="label_speed">سرعت</string>
+    <string name="label_new_record">رکورد جدید!</string>
+    <string name="label_game_over">برخورد با لیزر!</string>
+    <string name="label_paused">بازی متوقف شد</string>
+    <string name="label_drag_hint">برای حرکت توپ، انگشت خود را روی صفحه بکشید</string>
+    <string name="label_daily_seed_tag">رویداد روزانه • سکه ۲ برابر</string>
+    <string name="label_missions_title">مأموریت‌های روزانه</string>
+    <string name="label_achievements_title">دستاوردها</string>
+    <string name="label_leaderboard_title">جدول رتبه‌بندی</string>
+    <string name="label_challenge_box">چالش با دوستان</string>
+    <string name="label_privacy_policy">سیاست حریم خصوصی</string>
+    <string name="privacy_policy_body">بازی Neon Dodge امتیازها، سکه‌ها، پوسته‌ها، مأموریت‌ها و تنظیمات شما را به‌صورت محلی و امن با Android Jetpack DataStore روی دستگاه ذخیره می‌کند. هیچ داده شخصی جمع‌آوری یا به سرور خارجی ارسال نمی‌شود. کدهای چالش فقط شامل بذر تصادفی و امتیاز بازی برای اشتراک‌گذاری با دوستان هستند.</string>
+</resources>
